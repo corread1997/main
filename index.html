@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Wade Enterprise Global</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <a href="#main-content" class="skip-link">Skip to main content</a>
+        <header class="header-bar">
+            <a href="index.html" class="header-logo">
+                <img src="logo.png" alt="Wade Enterprise Global LLC" />
+            </a>
+            <p class="header-slogan">"Building futures, one victor at a time."</p>
+            <div class="header-nav-wrap">
+                <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#who-we-serve">Who we serve</a></li>
+                    <li><a href="#what-we-do">What we do</a></li>
+                    <li><a href="#contact">Get in touch</a></li>
+                </ul>
+            </div>
+            <div class="header-actions">
+                <div class="dropdown">
+                    <button
+                        type="button"
+                        class="btn btn-preorder dropdown-toggle"
+                        aria-expanded="false"
+                        aria-haspopup="true"
+                    >
+                        Pre-order
+                        <svg
+                            class="dropdown-chevron"
+                            width="16"
+                            height="16"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                        >
+                            <path d="M6 9l6 6 6-6" />
+                        </svg>
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a href="index.html?consult=preorder">Place order</a></li>
+                        <li><a href="#">View menu</a></li>
+                        <li class="dropdown-tagline">Brought to you by PFTheoryLLC</li>
+                    </ul>
+                </div>
+                <div class="dropdown">
+                    <button
+                        type="button"
+                        class="btn btn-it-serves dropdown-toggle"
+                        aria-expanded="false"
+                        aria-haspopup="true"
+                    >
+                        Schedule IT services
+                        <svg
+                            class="dropdown-chevron"
+                            width="16"
+                            height="16"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                        >
+                            <path d="M6 9l6 6 6-6" />
+                        </svg>
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a href="it-services.html">Schedule IT services</a></li>
+                    </ul>
+                </div>
+                <a href="index.html?consult=general" class="btn btn-join">Join us</a>
+            </div>
+        </header>
+
+        <button class="back-to-top" aria-label="Back to top">↑</button>
+
+        <main class="index-main" id="main-content">
+            <section class="hero page-section" id="home" data-section="home">
+                <div class="hero-inner">
+                    <h1 class="hero-title">Building futures, one victor at a time.</h1>
+                    <p class="hero-subline">
+                        We help young adults and veterans with job training and housing in our pods.
+                    </p>
+                    <a href="#contact" class="btn btn-join hero-cta" id="heroGetInTouch">Get in touch</a>
+                </div>
+            </section>
+
+            <section class="content-section page-section" id="who-we-serve" data-section="who-we-serve">
+                <div class="content-inner">
+                    <h2 class="section-title">Who we serve</h2>
+                    <div class="pillar-grid">
+                        <article class="pillar-card">
+                            <h3>Young adults</h3>
+                            <p>
+                                We support young adults with the skills and stability they need to build independent
+                                futures. Our job training and housing programs create pathways to lasting success.
+                            </p>
+                        </article>
+                        <article class="pillar-card">
+                            <h3>Veterans</h3>
+                            <p>
+                                We serve veterans with dedicated job training and housing options, including our pods.
+                                Our mission is to help every victor transition into the next chapter with confidence.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section content-section-alt page-section" id="what-we-do" data-section="what-we-do">
+                <div class="content-inner">
+                    <h2 class="section-title">What we do</h2>
+                    <div class="pillar-grid">
+                        <article class="pillar-card">
+                            <h3>Job training</h3>
+                            <p>
+                                We provide job training that prepares participants for real opportunities. From skills
+                                development to placement support, we focus on outcomes that last.
+                            </p>
+                        </article>
+                        <article class="pillar-card">
+                            <h3>Housing & pods</h3>
+                            <p>
+                                We offer housing solutions that include our pods—safe, stable places to live while
+                                building toward long-term independence. Housing and support go hand in hand.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="contact-section page-section" id="contact" data-section="contact">
+                <div class="content-inner">
+                    <h2 class="section-title">Get involved</h2>
+                    <p class="contact-intro">
+                        Whether you want to learn more, get support, or partner with us—we'd love to hear from you.
+                    </p>
+                    <button type="button" class="btn btn-join contact-cta-btn" id="contactSectionCta">
+                        Get in touch
+                    </button>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <p class="footer-brand">Wade Enterprise Global LLC</p>
+                <p class="footer-slogan">"Building futures, one victor at a time."</p>
+                <p class="footer-links">
+                    <a href="it-services.html">IT Services</a>
+                    <a href="index.html?consult=preorder">Pre-order</a>
+                    <a href="#contact" id="footerGetInTouch">Get in touch</a>
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                    <a href="disclosure.html">Terms & Disclosure</a>
+                </p>
+                <p class="footer-copy">&copy; 2026 Wade Enterprise Global LLC. All rights reserved.</p>
+            </div>
+        </footer>
+
+        <div
+            class="contact-modal"
+            id="contactModal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="contactModalTitle"
+            aria-hidden="true"
+        >
+            <div class="contact-modal-backdrop"></div>
+            <div class="contact-modal-content">
+                <button class="contact-modal-close" aria-label="Close contact form">×</button>
+                <h2 id="contactModalTitle">Get in Touch</h2>
+                <form class="contact-form" id="contactForm">
+                    <label for="contact-reason">Reason for contact</label>
+                    <select id="contact-reason" name="consultation_type" required>
+                        <option value="general">General inquiry / Our purpose</option>
+                        <option value="it-services">IT Services consultation</option>
+                        <option value="tuning-kit-preorder">Tuning kit pre-order</option>
+                    </select>
+                    <label for="contact-name">Name</label>
+                    <input type="text" id="contact-name" name="name" required />
+                    <label for="contact-email">Email</label>
+                    <input type="email" id="contact-email" name="email" required />
+                    <label for="contact-message">Message</label>
+                    <textarea id="contact-message" name="message" rows="4" required></textarea>
+                    <button type="submit" class="btn-submit">Send</button>
+                </form>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+        <script src="design-tool.js"></script>
+    </body>
+</html>

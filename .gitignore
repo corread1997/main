@@ -1,0 +1,16 @@
+# Database and secrets - never commit
+.env
+api/config.php
+
+# Dependencies and build output
+node_modules/
+editor/dist/
+editor/dist-ssr/
+
+# IDE and debug
+.cursor/debug.log
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.local

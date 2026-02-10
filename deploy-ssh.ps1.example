@@ -1,0 +1,30 @@
+# Deploy website via SSH
+# 1. Copy this file to deploy-ssh.ps1
+# 2. Set SERVER, KEY_PATH, and REMOTE_PATH below
+# 3. Run: powershell -ExecutionPolicy Bypass -File deploy-ssh.ps1
+
+$SERVER = "your_user@your_server_ip"   # e.g. ubuntu@12.34.56.78
+$KEY_PATH = "C:\Users\deric\.ssh\deploy_key"  # path to your PRIVATE key file
+$REMOTE_PATH = "/var/www/html"         # path on the server for the website
+
+$PROJECT = "c:\Users\deric\OneDrive\Documents\My first website"
+$FILES = @(
+    "index.html",
+    "it-services.html",
+    "privacy.html",
+    "terms.html",
+    "disclosure.html",
+    "styles.css",
+    "script.js",
+    "design-tool.js",
+    "logo.png"
+)
+
+Set-Location $PROJECT
+foreach ($f in $FILES) {
+    if (Test-Path $f) {
+        scp -i $KEY_PATH $f "${SERVER}:${REMOTE_PATH}/"
+        if ($LASTEXITCODE -ne 0) { Write-Error "Failed: $f"; exit 1 }
+    }
+}
+Write-Host "Deploy done."
